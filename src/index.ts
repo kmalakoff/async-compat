@@ -1,10 +1,10 @@
-export { default as asyncFunction } from './asyncFunction.ts';
-export { default as asyncValue } from './asyncValue.ts';
-export { default as defaultValue } from './defaultValue.ts';
+export { default as asyncFunction } from './async-function.ts';
+export { default as asyncValue } from './async-value.ts';
+export { default as defaultValue } from './default-value.ts';
 export * from './types.ts';
 
-import { default as asyncFunction } from './asyncFunction.ts';
-import { default as asyncValue } from './asyncValue.ts';
-import { default as defaultValue } from './defaultValue.ts';
+import { default as asyncFunction } from './async-function.ts';
+import { default as asyncValue } from './async-value.ts';
+import { default as defaultValue } from './default-value.ts';
 
 export default { asyncFunction, asyncValue, defaultValue };
